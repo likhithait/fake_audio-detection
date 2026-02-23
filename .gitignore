@@ -1,0 +1,21 @@
+# Python cache
+__pycache__/
+*.pyc
+
+# Virtual environment
+venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# ML artifacts
+audio_real_fake_model.pkl
+
+# Dataset (VERY IMPORTANT)
+dataset/
+*.flac
+*.wav
+
+# OS junk
+.DS_Store
+Thumbs.db
