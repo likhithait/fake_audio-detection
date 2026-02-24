@@ -1,0 +1,10 @@
+{
+  "features": {
+    "n_mfcc": 60,
+    "use_delta": true,
+    "use_delta2": true,
+    "use_chroma": true,
+    "use_contrast": true,
+    "use_zcr": true
+  }
+}

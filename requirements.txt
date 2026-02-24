@@ -1,6 +1,0 @@
-numpy
-librosa
-tqdm
-scikit-learn
-soundfile
-joblib

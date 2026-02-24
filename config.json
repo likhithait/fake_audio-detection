@@ -1,0 +1,12 @@
+{
+  "dataset": {
+    "real_path": "dataset/combined_folder/real",
+    "fake_path": "dataset/combined_folder/fake",
+    "extension": ".flac",
+    "max_samples_per_class": 5000
+  },
+  "training": {
+    "test_size": 0.2,
+    "random_state": 42
+  }
+}
